@@ -7,8 +7,6 @@
     <list default="true" id="59e339a0-e2c6-4049-b9eb-8449e35cb863" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/../main.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/calculator/templates/calculator/_live_clock_widget.html" beforeDir="false" afterPath="$PROJECT_DIR$/calculator/templates/calculator/_live_clock_widget.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/calculator/templates/calculator/_unit_converter_widget.html" beforeDir="false" afterPath="$PROJECT_DIR$/calculator/templates/calculator/_unit_converter_widget.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,61 +34,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.794375156844444E-32" />
-      <entry key="MS500" value="1.2460383343691142E-6" />
-      <entry key="S2" value="0.13284270632855968" />
-      <entry key="S5" value="2.311770427428939" />
-      <entry key="S10" value="8.69604611017116" />
-      <entry key="S30" value="40.505582646915514" />
-      <entry key="S60" value="76.08183505077629" />
-      <entry key="M2" value="116.32641845713445" />
-      <entry key="M5" value="161.7466853904252" />
-      <entry key="M10" value="193.7484909264215" />
-      <entry key="M15" value="215.78935996067915" />
-      <entry key="M30" value="259.583928680586" />
-      <entry key="H1" value="317.4152437623225" />
-      <entry key="H2" value="385.65217267700143" />
-      <entry key="H4" value="444.6474810611884" />
-      <entry key="D1" value="516.3162020332318" />
-      <entry key="W1" value="531.3940448406413" />
+      <entry key="MS100" value="2.0240212125029196E-25" />
+      <entry key="MS500" value="3.08461718437045E-5" />
+      <entry key="S2" value="0.32479007985496505" />
+      <entry key="S5" value="3.4417038468077306" />
+      <entry key="S10" value="10.942553433149811" />
+      <entry key="S30" value="42.75169803264625" />
+      <entry key="S60" value="82.28003243382915" />
+      <entry key="M2" value="130.6284743764455" />
+      <entry key="M5" value="187.41541953366868" />
+      <entry key="M10" value="225.20008433447506" />
+      <entry key="M15" value="249.47814983873238" />
+      <entry key="M30" value="295.8321662495404" />
+      <entry key="H1" value="355.1518203758091" />
+      <entry key="H2" value="424.2931901978435" />
+      <entry key="H4" value="483.86990430324687" />
+      <entry key="D1" value="556.1667567524936" />
+      <entry key="W1" value="571.3720990405486" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0003073137630627" />
-      <entry key="S2" value="1.1324022918355083" />
-      <entry key="S5" value="1.4454133615226428" />
-      <entry key="S10" value="1.67058107020125" />
-      <entry key="S30" value="2.1092599392758835" />
-      <entry key="S60" value="2.681373440481984" />
-      <entry key="M2" value="3.492104853553151" />
-      <entry key="M5" value="4.650992352683803" />
-      <entry key="M10" value="5.643494558444127" />
-      <entry key="M15" value="6.361177370910846" />
-      <entry key="M30" value="7.633072049530515" />
-      <entry key="H1" value="8.718647445526695" />
-      <entry key="H2" value="9.569013734370095" />
-      <entry key="H4" value="10.173607071185517" />
-      <entry key="D1" value="10.84156261216657" />
-      <entry key="W1" value="10.976769013026017" />
+      <entry key="MS100" value="1.0000000000000002" />
+      <entry key="MS500" value="1.0007001734609453" />
+      <entry key="S2" value="1.1626753211687935" />
+      <entry key="S5" value="1.4959542036763223" />
+      <entry key="S10" value="1.8496490370836964" />
+      <entry key="S30" value="2.8392290495737327" />
+      <entry key="S60" value="3.7438520466049408" />
+      <entry key="M2" value="4.833422619703828" />
+      <entry key="M5" value="6.28386053613097" />
+      <entry key="M10" value="7.41774526041405" />
+      <entry key="M15" value="8.190956151811132" />
+      <entry key="M30" value="9.530684567930635" />
+      <entry key="H1" value="10.660126072816093" />
+      <entry key="H2" value="11.536895959107024" />
+      <entry key="H4" value="12.156535541809973" />
+      <entry key="D1" value="12.8385312454233" />
+      <entry key="W1" value="12.976330583669718" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3693551480734761E-7" />
-      <entry key="MS500" value="0.04240084238113214" />
-      <entry key="S2" value="0.6351327544483643" />
-      <entry key="S5" value="3.3370769514478003" />
-      <entry key="S10" value="10.093193139227445" />
-      <entry key="S30" value="42.480275237837056" />
-      <entry key="S60" value="78.66706833445637" />
-      <entry key="M2" value="119.74949660738173" />
-      <entry key="M5" value="166.35872424523362" />
-      <entry key="M10" value="199.36810271022668" />
-      <entry key="M15" value="222.1325721300708" />
-      <entry key="M30" value="267.2061468324757" />
-      <entry key="H1" value="326.12750040091237" />
-      <entry key="H2" value="395.2175137618393" />
-      <entry key="H4" value="454.8190578743642" />
-      <entry key="D1" value="527.1573878941803" />
-      <entry key="W1" value="542.3707588872354" />
+      <entry key="MS100" value="7.831458144390702E-10" />
+      <entry key="MS500" value="0.015158228500421814" />
+      <entry key="S2" value="0.7509866067412174" />
+      <entry key="S5" value="4.45938120344498" />
+      <entry key="S10" value="12.46815162884815" />
+      <entry key="S30" value="45.4073855996633" />
+      <entry key="S60" value="85.89374453306114" />
+      <entry key="M2" value="135.37136263090673" />
+      <entry key="M5" value="193.6494188726667" />
+      <entry key="M10" value="232.58788264856918" />
+      <entry key="M15" value="257.64693553954123" />
+      <entry key="M30" value="305.34979631897056" />
+      <entry key="H1" value="365.804424624241" />
+      <entry key="H2" value="435.8258386745209" />
+      <entry key="H4" value="496.02411936549686" />
+      <entry key="D1" value="569.0048624077211" />
+      <entry key="W1" value="584.3483676677912" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -104,32 +102,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;SHELLCHECK.PATH&quot;: &quot;I do mind&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/admin/django_projects/QC_calculator/plastic_qc_calculator&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "SHELLCHECK.PATH": "I do mind",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/admin/django_projects/MTT Project/polysense-ims_2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
