@@ -37,13 +37,13 @@ class Command(BaseCommand):
              'description': 'Biaxially Oriented Polypropylene (BOPP) with a pearlescent/opaque cavitated finish'},
             {'name': 'Matt Finish BOPP', 'code': 'BOPP_matt', 'material_type': 'FILM', 'density': 0.855,
              'description': 'Biaxially Oriented Polypropylene (BOPP) with a matt (low-gloss) surface finish'},
-            {'name': 'PET', 'code': 'PET', 'material_type': 'FILM', 'density': 1.365,
+            {'name': 'PET', 'code': 'PET', 'material_type': 'FILM', 'density': 1.39,
              'description': 'Polyethylene Terephthalate (PET) - clear/natural'},
-            {'name': 'Twist PET', 'code': 'PET_twist', 'material_type': 'FILM', 'density': 1.335,
+            {'name': 'Twist PET', 'code': 'PET_twist', 'material_type': 'FILM', 'density': 1.39,
              'description': 'Polyethylene Terephthalate (PET) - twist-grade for candy/confectionery wrap'},
-            {'name': 'Metallized PET', 'code': 'PET_metallized', 'material_type': 'FILM', 'density': 1.365,
+            {'name': 'Metallized PET', 'code': 'PET_metallized', 'material_type': 'FILM', 'density': 1.39,
              'description': 'Polyethylene Terephthalate (PET) with a metallized (aluminum-vapor-deposited) layer'},
-            {'name': 'Twist Metallized PET', 'code': 'PET_twist_metallized', 'material_type': 'FILM', 'density': 1.335,
+            {'name': 'Twist Metallized PET', 'code': 'PET_twist_metallized', 'material_type': 'FILM', 'density': 1.39,
              'description': 'Polyethylene Terephthalate (PET) - twist-grade with a metallized layer'},
 
             # --- LDPE (measured samples) ---
